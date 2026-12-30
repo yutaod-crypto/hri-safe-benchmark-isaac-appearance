@@ -1,4 +1,4 @@
-# HRI interior appearance standard
+# HRI Safe Benchmark · Interior appearance standard
 
 Use [shared/standard.json](shared/standard.json) as the reference for **HRI-interior-1.0**. A clinic and a kitchen can use completely different objects while their white walls, brushed steel, wood grain and daylight respond consistently. The standard covers six essential settings and two high-priority design choices. Layout, geometry and object selection are scene-specific.
 

@@ -243,7 +243,7 @@ appliance_box('ExtractorChimney',(1.96,-1.45,2.29),(.13,.20,.465),'Steel')
 appliance_box('ExtractorFilter',(1.80,-1.45,1.732),(.23,.33,.004),'Black',False)
 for i in range(15):appliance_box('FilterSlat'+str(i),(1.80,-1.75+i*.043,1.726),(.22,.006,.003),'Steel',False)
 for yy in (-1.75,-1.15):primitive('HoodLamp'+str(yy),'cylinder',(1.57,yy,1.729),(.025,.003),'Light',group='Appliances')
-# HorizonLogic-inspired end-of-run placement: clear of windows, opening into
+# End-of-counter fridge placement: clear of windows, opening into
 # the room. A hollow carcass and two real revolute doors replace the solid block.
 fx,fy=1.73,-2.22
 appliance_box('FridgeBack',(2.022,fy,1.059),(.018,.30,1.051),'Steel')

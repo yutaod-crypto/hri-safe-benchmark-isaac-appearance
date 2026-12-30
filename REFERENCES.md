@@ -1,9 +1,10 @@
 # Design and asset provenance
 
-The environment geometry is adapted from the user's local benchmark, with authored additions. It is not a measured reconstruction of an online photograph.
+The HRI Safe Benchmark kitchen combines the original prep workcell and dining furniture with new lighting, finishes and appliances.
 
 - Prep source: `hri-benchmark/assets/generated/workcell_v1.xml` and `src/hri_benchmark/workcell.py`. The bundled `source/fixtures.xml` contains only static environment geoms. Source benchmark guidance: [True food-prep catalogue](https://www.truemfg.com/wp-content/uploads/2025/02/Food-Prep.pdf).
 - Dining source: `hri-benchmark/evaluations/h103_scene/scene.xml`, `src/hri_benchmark/dining_appearance.py`, and `configs/scenes/h1_03_reference.json`. `source/dining.xml` contains only selected furniture and centerpiece geometry. `source/dining_reference.json` records the original supplied-photo description. People and robot assets are excluded.
+- Fridge design reference only. The end-of-counter placement and hinged cabinet draw on the separate HorizonLogic kitchen in `scenes/shared-environments/kitchen-isaac-v2`.
 - [SELÈ Studio stone and oak kitchen](https://sele-studio.com/en/projects/stone-oak-kitchen/): visual reference inspected for concealed shelf illumination, material contrast, and window daylight. This source is itself a design visualization. No mesh or texture from that image is embedded in the scene.
 - [ALLURE kitchen with dining island](https://www.allurekitchencabinet.com/modern-kitchen-cabinets/white-oak-kitchen-cabinets-with-dining-island): supplementary spatial reference for combined kitchen and dining functions. The benchmark furniture determines this scene's table geometry.
 - [Restaurant kitchen design lessons](https://www.thekitchn.com/things-to-learn-from-restaurant-kitchens-kitchen-design-lessons-217862): supplementary open-shelf/preparation-area reference.

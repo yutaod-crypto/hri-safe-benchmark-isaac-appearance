@@ -1,6 +1,6 @@
-# HorizonLogic · Isaac Sim appearance standard
+# HRI Safe Benchmark · Isaac Sim appearance standard
 
-Use the same lighting, surface finishes and camera response across HRI benchmark environments. The [appearance guide](APPEARANCE.md) covers the eight shared visual conventions. Each scene author chooses the layout, geometry and individual objects.
+Use the same lighting, surface finishes and camera response across HRI Safe Benchmark environments. The [appearance guide](APPEARANCE.md) covers the eight shared visual conventions. Each scene author chooses the layout, geometry and individual objects.
 
 The complete [kitchen and dining scene](KITCHEN.md) is the reference implementation. It includes the MuJoCo prep workcell and dining furniture snapshots, an upper-floor city backdrop, working fridge and freezer doors, and six door-controlled shelf lights. The reference scene contains no people or robots.
 
@@ -21,8 +21,8 @@ Clone the repository and open `index.html` for the gallery or `lighting-comparis
 ## Run in Isaac Sim
 
 ```bash
-git clone https://github.com/yutaod-crypto/horizonlogic-isaac-appearance.git
-cd horizonlogic-isaac-appearance
+git clone https://github.com/yutaod-crypto/hri-safe-benchmark-isaac-appearance.git
+cd hri-safe-benchmark-isaac-appearance
 ```
 
 Open **kitchen.usda** in Isaac Sim to inspect the assembled scene. Keep the relative folders together. The repository includes textures, layers and source data. Isaac Sim supplies OmniPBR, the RTX renderer and PhysX. The reference renders used Isaac Sim 6.0 on Linux with an RTX GPU.
