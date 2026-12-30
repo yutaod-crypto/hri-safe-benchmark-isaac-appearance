@@ -1,0 +1,22 @@
+{
+  "Island": {
+    "settled_z": 0.8739999532699585,
+    "expected_z": 0.874,
+    "passed": true
+  },
+  "Sink": {
+    "settled_z": 0.7080000042915344,
+    "expected_z": 0.708,
+    "passed": true
+  },
+  "Floor": {
+    "settled_z": 0.032999999821186066,
+    "expected_z": 0.033,
+    "passed": true
+  },
+  "Dining": {
+    "settled_z": 0.7929999828338623,
+    "expected_z": 0.793,
+    "passed": true
+  }
+}

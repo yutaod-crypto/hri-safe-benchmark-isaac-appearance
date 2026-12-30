@@ -1,0 +1,7 @@
+# Daytime city backdrop
+
+The built-in image generator created [city_daytime.png](shared/textures/city_daytime.png) on 2026-12-29. The window UV coordinates frame the original bitmap.
+
+## Final prompt
+
+Use case: photorealistic-natural. Asset type: original panoramic city background texture for the windows of an Isaac Sim kitchen and dining room. Create a realistic architectural photograph of a broad sunlit modern American downtown, viewed from the 20th to 30th floor of a building across the city rather than straight down. Los Angeles-like atmosphere: diverse pale concrete mid-rise blocks in the foreground, a coherent cluster of glass and stone skyscrapers in the middle distance, an expansive urban grid receding toward faint hazy hills. Bright clear late-morning daylight, pale blue sky, gentle warm sunlight, atmospheric perspective, restrained natural saturation. Wide landscape panorama, roughly 3:2, horizon level at about 40 percent from the top, camera approximately level with mild downward view, normal lens perspective, perfectly straight vertical building edges, no fisheye or barrel distortion. The skyline should feel distant and extensive, with enough foreground urban detail to convey an upper-floor view. Render the exterior view alone: no interior, no window frame, no glass reflection, no balcony, no nearby rooftop furniture. No text, brands, signage, watermark, or logo. This is a new original cityscape composition, not a reconstruction or edit of any reference photograph.

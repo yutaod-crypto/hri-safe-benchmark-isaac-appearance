@@ -1,0 +1,86 @@
+{
+  "Overview": {
+    "camera": "Overview",
+    "mode": "both",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 103.96287465706448,
+    "std": 69.08807734857461,
+    "clipped_white_fraction": 0.0088818158436214
+  },
+  "Room": {
+    "camera": "Room",
+    "mode": "both",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 119.88673825445817,
+    "std": 70.91294478054871,
+    "clipped_white_fraction": 0.007589377572016461
+  },
+  "Prep": {
+    "camera": "Prep",
+    "mode": "both",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 153.2871322016461,
+    "std": 71.10198975347046,
+    "clipped_white_fraction": 0.006175411522633745
+  },
+  "Sink": {
+    "camera": "Sink",
+    "mode": "both",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 147.64724901406035,
+    "std": 62.579294351494674,
+    "clipped_white_fraction": 0.0009458590534979424
+  },
+  "Dining": {
+    "camera": "Dining",
+    "mode": "both",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 154.62998542524005,
+    "std": 72.57440067403896,
+    "clipped_white_fraction": 0.02901684670781893
+  },
+  "Cooking": {
+    "camera": "Cooking",
+    "mode": "both",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 134.31599558470506,
+    "std": 66.24144283689657,
+    "clipped_white_fraction": 5.079732510288066e-05
+  },
+  "Fridge": {
+    "camera": "Fridge",
+    "mode": "both",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 88.58038237311385,
+    "std": 61.98416202340212,
+    "clipped_white_fraction": 3.215020576131687e-06
+  }
+}

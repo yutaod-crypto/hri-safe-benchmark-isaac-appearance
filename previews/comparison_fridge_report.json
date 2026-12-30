@@ -1,0 +1,38 @@
+{
+  "comparison_fridge_home": {
+    "camera": "Fridge",
+    "mode": "home",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 45.91144740226338,
+    "std": 56.76927572599066,
+    "clipped_white_fraction": 3.215020576131687e-06
+  },
+  "comparison_fridge_sunlight": {
+    "camera": "Fridge",
+    "mode": "sunlight",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 52.214145233196156,
+    "std": 40.20730489758971,
+    "clipped_white_fraction": 0.0
+  },
+  "comparison_fridge_both": {
+    "camera": "Fridge",
+    "mode": "both",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 81.14703896604938,
+    "std": 54.142646558845186,
+    "clipped_white_fraction": 3.858024691358025e-06
+  }
+}

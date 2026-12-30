@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "prim_count": 1126,
+  "mesh_count": 502,
+  "original_fixture_transforms_preserved": 147,
+  "original_dining_fixtures_preserved": 75,
+  "task_surface_heights_m": {
+    "fixture_countertop_": 0.8349999997168779,
+    "fixture_cutting_board_": 0.8490000002160668
+  },
+  "missing_assets": [],
+  "lights": 19,
+  "colliders_total": 221,
+  "dynamic_fixture_bodies": 2,
+  "reuse_idempotent": true,
+  "default_prim_reference_valid": true
+}

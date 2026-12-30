@@ -1,0 +1,6 @@
+{
+  "method": "built-in image_gen.imagegen",
+  "prompt": "../../CITY_PROMPT.md",
+  "sha256": "359505dae98cd568427209b386bde3faf604ed966c5a30cc6ef00f6223ad53b5",
+  "description": "Original generated daytime upper-floor city view guided by the supplied reference"
+}

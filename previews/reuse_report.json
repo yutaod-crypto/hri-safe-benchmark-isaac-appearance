@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "source_unchanged": true,
+  "existing_light_disabled_in_overlay": true,
+  "camera_exposure_applied": true,
+  "sensor_lens_preserved": true,
+  "materials_available": true,
+  "default_prim_reference_preserves_new_lighting": true,
+  "modes": [
+    "both",
+    "home",
+    "sunlight"
+  ]
+}

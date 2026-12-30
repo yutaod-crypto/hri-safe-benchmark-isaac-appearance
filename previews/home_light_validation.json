@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "source_type": "UsdLuxDiskLight",
+  "neutral_kelvin": 4700,
+  "intensity": 54000,
+  "repeat_application_does_not_duplicate": true,
+  "anonymous_stage_materials_resolve": true,
+  "room_center_and_ceiling_height_applied": true,
+  "cross_scene_overlay_option_verified": true
+}

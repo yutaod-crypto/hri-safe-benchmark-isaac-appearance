@@ -1,0 +1,434 @@
+#usda 1.0
+(
+    customLayerData = {
+        string cameraExposure = "unchanged"
+        string lightingMode = "home"
+    }
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @./kitchen.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Looks"
+    {
+        over "Light"
+        {
+            over "Preview"
+            {
+                color3f inputs:emissiveColor = (20, 19, 17.2) (
+                    customData = {
+                        float3 hriLightingOriginal = (20, 19, 17.2)
+                    }
+                )
+            }
+
+            over "PBR"
+            {
+                float inputs:emissive_intensity = 20 (
+                    customData = {
+                        double hriLightingOriginal = 20
+                    }
+                )
+            }
+        }
+
+        over "ShelfLED"
+        {
+            over "Preview"
+            {
+                color3f inputs:emissiveColor = (836, 902.5, 950) (
+                    customData = {
+                        float3 hriLightingOriginal = (836, 902.5, 950)
+                    }
+                )
+            }
+
+            over "PBR"
+            {
+                float inputs:emissive_intensity = 950 (
+                    customData = {
+                        double hriLightingOriginal = 950
+                    }
+                )
+            }
+        }
+
+        over "HomeDiffuser"
+        {
+            over "Preview"
+            {
+                color3f inputs:emissiveColor = (180, 172.8, 160.2) (
+                    customData = {
+                        float3 hriLightingOriginal = (180, 172.8, 160.2)
+                    }
+                )
+            }
+
+            over "PBR"
+            {
+                float inputs:emissive_intensity = 180 (
+                    customData = {
+                        double hriLightingOriginal = 180
+                    }
+                )
+            }
+        }
+
+        over "WindowDaylight"
+        {
+            over "Preview"
+            {
+                color3f inputs:emissiveColor = (0, 0, 0) (
+                    customData = {
+                        float3 hriLightingOriginal = (350, 315, 252.00002)
+                    }
+                )
+            }
+
+            over "PBR"
+            {
+                float inputs:emissive_intensity = 0 (
+                    customData = {
+                        double hriLightingOriginal = 350
+                    }
+                )
+            }
+        }
+
+        over "CityView"
+        {
+            over "Preview"
+            {
+                color3f inputs:emissiveColor = (0, 0, 0) (
+                    customData = {
+                        float3 hriLightingOriginal = (420, 420, 420)
+                    }
+                )
+            }
+
+            over "PBR"
+            {
+                float inputs:emissive_intensity = 0 (
+                    customData = {
+                        double hriLightingOriginal = 420
+                    }
+                )
+            }
+
+            over "EmissionTexture"
+            {
+                float4 inputs:scale = (0, 0, 0, 0) (
+                    customData = {
+                        float4 hriLightingOriginal = (420, 420, 420, 1)
+                    }
+                )
+            }
+        }
+    }
+
+    over "Lighting"
+    {
+        over "Window"
+        {
+            float inputs:intensity = 0 (
+                customData = {
+                    double hriLightingOriginal = 2500
+                }
+            )
+        }
+
+        over "Ceiling"
+        {
+            float inputs:intensity = 350 (
+                customData = {
+                    double hriLightingOriginal = 350
+                }
+            )
+        }
+
+        over "FrontFill"
+        {
+            float inputs:intensity = 0 (
+                customData = {
+                    double hriLightingOriginal = 280
+                }
+            )
+        }
+
+        over "Environment"
+        {
+            float inputs:intensity = 0 (
+                customData = {
+                    double hriLightingOriginal = 35
+                }
+            )
+        }
+
+        over "HomeCeiling"
+        {
+            over "Materials"
+            {
+                over "Light"
+                {
+                    over "Preview"
+                    {
+                        color3f inputs:emissiveColor = (20, 19, 17.2) (
+                            customData = {
+                                float3 hriLightingOriginal = (20, 19, 17.2)
+                            }
+                        )
+                    }
+
+                    over "PBR"
+                    {
+                        float inputs:emissive_intensity = 20 (
+                            customData = {
+                                double hriLightingOriginal = 20
+                            }
+                        )
+                    }
+                }
+
+                over "ShelfLED"
+                {
+                    over "Preview"
+                    {
+                        color3f inputs:emissiveColor = (836, 902.5, 950) (
+                            customData = {
+                                float3 hriLightingOriginal = (836, 902.5, 950)
+                            }
+                        )
+                    }
+
+                    over "PBR"
+                    {
+                        float inputs:emissive_intensity = 950 (
+                            customData = {
+                                double hriLightingOriginal = 950
+                            }
+                        )
+                    }
+                }
+
+                over "HomeDiffuser"
+                {
+                    over "Preview"
+                    {
+                        color3f inputs:emissiveColor = (180, 172.8, 160.2) (
+                            customData = {
+                                float3 hriLightingOriginal = (180, 172.8, 160.2)
+                            }
+                        )
+                    }
+
+                    over "PBR"
+                    {
+                        float inputs:emissive_intensity = 180 (
+                            customData = {
+                                double hriLightingOriginal = 180
+                            }
+                        )
+                    }
+                }
+
+                over "WindowDaylight"
+                {
+                    over "Preview"
+                    {
+                        color3f inputs:emissiveColor = (0, 0, 0) (
+                            customData = {
+                                float3 hriLightingOriginal = (350, 315, 252.00002)
+                            }
+                        )
+                    }
+
+                    over "PBR"
+                    {
+                        float inputs:emissive_intensity = 0 (
+                            customData = {
+                                double hriLightingOriginal = 350
+                            }
+                        )
+                    }
+                }
+
+                over "CityView"
+                {
+                    over "Preview"
+                    {
+                        color3f inputs:emissiveColor = (0, 0, 0) (
+                            customData = {
+                                float3 hriLightingOriginal = (420, 420, 420)
+                            }
+                        )
+                    }
+
+                    over "PBR"
+                    {
+                        float inputs:emissive_intensity = 0 (
+                            customData = {
+                                double hriLightingOriginal = 420
+                            }
+                        )
+                    }
+
+                    over "EmissionTexture"
+                    {
+                        float4 inputs:scale = (0, 0, 0, 0) (
+                            customData = {
+                                float4 hriLightingOriginal = (420, 420, 420, 1)
+                            }
+                        )
+                    }
+                }
+            }
+
+            over "Source"
+            {
+                float inputs:intensity = 54000 (
+                    customData = {
+                        double hriLightingOriginal = 54000
+                    }
+                )
+            }
+        }
+
+        over "Sun"
+        {
+            float inputs:intensity = 0 (
+                customData = {
+                    double hriLightingOriginal = 9000
+                }
+            )
+        }
+
+        over "DiningWindow"
+        {
+            float inputs:intensity = 0 (
+                customData = {
+                    double hriLightingOriginal = 2500
+                }
+            )
+        }
+
+        over "DiningPendant"
+        {
+            float inputs:intensity = 1800 (
+                customData = {
+                    double hriLightingOriginal = 1800
+                }
+            )
+        }
+
+        over "TaskStrip0"
+        {
+            float inputs:intensity = 4000 (
+                customData = {
+                    double hriLightingOriginal = 4000
+                }
+            )
+        }
+
+        over "TaskStrip1"
+        {
+            float inputs:intensity = 4000 (
+                customData = {
+                    double hriLightingOriginal = 4000
+                }
+            )
+        }
+
+        over "ExtractorTask"
+        {
+            float inputs:intensity = 1600 (
+                customData = {
+                    double hriLightingOriginal = 1600
+                }
+            )
+        }
+
+        over "Pendant0"
+        {
+            float inputs:intensity = 1000 (
+                customData = {
+                    double hriLightingOriginal = 1000
+                }
+            )
+        }
+
+        over "Pendant1"
+        {
+            float inputs:intensity = 1000 (
+                customData = {
+                    double hriLightingOriginal = 1000
+                }
+            )
+        }
+
+        over "FridgeInterior"
+        {
+            over "Strip0"
+            {
+                float inputs:intensity = 8500 (
+                    customData = {
+                        double hriLightingOriginal = 8500
+                    }
+                )
+            }
+
+            over "Strip1"
+            {
+                float inputs:intensity = 8500 (
+                    customData = {
+                        double hriLightingOriginal = 8500
+                    }
+                )
+            }
+
+            over "Strip2"
+            {
+                float inputs:intensity = 8500 (
+                    customData = {
+                        double hriLightingOriginal = 8500
+                    }
+                )
+            }
+
+            over "Strip3"
+            {
+                float inputs:intensity = 8500 (
+                    customData = {
+                        double hriLightingOriginal = 8500
+                    }
+                )
+            }
+        }
+
+        over "FreezerInterior"
+        {
+            over "Strip0"
+            {
+                float inputs:intensity = 8500 (
+                    customData = {
+                        double hriLightingOriginal = 8500
+                    }
+                )
+            }
+
+            over "Strip1"
+            {
+                float inputs:intensity = 8500 (
+                    customData = {
+                        double hriLightingOriginal = 8500
+                    }
+                )
+            }
+        }
+    }
+}
+

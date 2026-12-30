@@ -1,0 +1,773 @@
+#usda 1.0
+(
+    defaultPrim = "Materials"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Scope "Materials"
+{
+    def Material "Steel"
+    {
+        token outputs:mdl:surface.connect = </Materials/Steel/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Steel/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.57, 0.6, 0.62)
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 1
+            float inputs:roughness = 0.3
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.57, 0.6, 0.62)
+            float inputs:metallic_constant = 1
+            float inputs:reflection_roughness_constant = 0.3
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "PolishedSteel"
+    {
+        token outputs:mdl:surface.connect = </Materials/PolishedSteel/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/PolishedSteel/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.65, 0.68, 0.7)
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 1
+            float inputs:roughness = 0.18
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.65, 0.68, 0.7)
+            float inputs:metallic_constant = 1
+            float inputs:reflection_roughness_constant = 0.18
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "Oak"
+    {
+        token outputs:mdl:surface.connect = </Materials/Oak/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Oak/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.42, 0.28, 0.14)
+            color3f inputs:diffuseColor.connect = </Materials/Oak/Texture.outputs:rgb>
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.53
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.42, 0.28, 0.14)
+            asset inputs:diffuse_texture = @./textures/wood.jpg@
+            color3f inputs:diffuse_tint = (1, 1, 1)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.53
+            float inputs:round_edges_radius = 0.0015
+            float2 inputs:texture_scale = (1, 1)
+            token outputs:out
+        }
+
+        def Shader "Texture"
+        {
+            uniform token info:id = "UsdUVTexture"
+            asset inputs:file = @./textures/wood.jpg@
+            token inputs:sourceColorSpace = "sRGB"
+            float2 inputs:st.connect = </Materials/Oak/UV.outputs:result>
+            float3 outputs:rgb
+        }
+
+        def Shader "UV"
+        {
+            uniform token info:id = "UsdPrimvarReader_float2"
+            token inputs:varname = "st"
+            float2 outputs:result
+        }
+    }
+
+    def Material "Stone"
+    {
+        token outputs:mdl:surface.connect = </Materials/Stone/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Stone/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.56, 0.53, 0.46)
+            color3f inputs:diffuseColor.connect = </Materials/Stone/Texture.outputs:rgb>
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.38
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.56, 0.53, 0.46)
+            asset inputs:diffuse_texture = @./textures/stone.png@
+            color3f inputs:diffuse_tint = (1, 1, 1)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.38
+            float inputs:round_edges_radius = 0.0015
+            float2 inputs:texture_scale = (1, 1)
+            token outputs:out
+        }
+
+        def Shader "Texture"
+        {
+            uniform token info:id = "UsdUVTexture"
+            asset inputs:file = @./textures/stone.png@
+            token inputs:sourceColorSpace = "sRGB"
+            float2 inputs:st.connect = </Materials/Stone/UV.outputs:result>
+            float3 outputs:rgb
+        }
+
+        def Shader "UV"
+        {
+            uniform token info:id = "UsdPrimvarReader_float2"
+            token inputs:varname = "st"
+            float2 outputs:result
+        }
+    }
+
+    def Material "Plaster"
+    {
+        token outputs:mdl:surface.connect = </Materials/Plaster/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Plaster/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.72, 0.7, 0.64)
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.86
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.72, 0.7, 0.64)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.86
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "Floor"
+    {
+        token outputs:mdl:surface.connect = </Materials/Floor/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Floor/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.34, 0.35, 0.33)
+            color3f inputs:diffuseColor.connect = </Materials/Floor/Texture.outputs:rgb>
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.67
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.34, 0.35, 0.33)
+            asset inputs:diffuse_texture = @./textures/floor.png@
+            color3f inputs:diffuse_tint = (1, 1, 1)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.67
+            float inputs:round_edges_radius = 0.0015
+            float2 inputs:texture_scale = (1, 1)
+            token outputs:out
+        }
+
+        def Shader "Texture"
+        {
+            uniform token info:id = "UsdUVTexture"
+            asset inputs:file = @./textures/floor.png@
+            token inputs:sourceColorSpace = "sRGB"
+            float2 inputs:st.connect = </Materials/Floor/UV.outputs:result>
+            float3 outputs:rgb
+        }
+
+        def Shader "UV"
+        {
+            uniform token info:id = "UsdPrimvarReader_float2"
+            token inputs:varname = "st"
+            float2 outputs:result
+        }
+    }
+
+    def Material "Sage"
+    {
+        token outputs:mdl:surface.connect = </Materials/Sage/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Sage/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.24, 0.32, 0.27)
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.48
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.24, 0.32, 0.27)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.48
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "Ceramic"
+    {
+        token outputs:mdl:surface.connect = </Materials/Ceramic/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Ceramic/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.74, 0.73, 0.66)
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.24
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.74, 0.73, 0.66)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.24
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "Terracotta"
+    {
+        token outputs:mdl:surface.connect = </Materials/Terracotta/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Terracotta/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.4, 0.16, 0.09)
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.72
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.4, 0.16, 0.09)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.72
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "Black"
+    {
+        token outputs:mdl:surface.connect = </Materials/Black/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Black/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.018, 0.023, 0.024)
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.018, 0.023, 0.024)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.5
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "White"
+    {
+        token outputs:mdl:surface.connect = </Materials/White/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/White/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.77, 0.79, 0.74)
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.55
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.77, 0.79, 0.74)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.55
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "Fabric"
+    {
+        token outputs:mdl:surface.connect = </Materials/Fabric/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Fabric/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.5, 0.5, 0.5)
+            color3f inputs:diffuseColor.connect = </Materials/Fabric/Texture.outputs:rgb>
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.93
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.5, 0.5, 0.5)
+            asset inputs:diffuse_texture = @./textures/fabric.jpg@
+            color3f inputs:diffuse_tint = (1, 1, 1)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.93
+            float inputs:round_edges_radius = 0.0015
+            float2 inputs:texture_scale = (1, 1)
+            token outputs:out
+        }
+
+        def Shader "Texture"
+        {
+            uniform token info:id = "UsdUVTexture"
+            asset inputs:file = @./textures/fabric.jpg@
+            token inputs:sourceColorSpace = "sRGB"
+            float2 inputs:st.connect = </Materials/Fabric/UV.outputs:result>
+            float3 outputs:rgb
+        }
+
+        def Shader "UV"
+        {
+            uniform token info:id = "UsdPrimvarReader_float2"
+            token inputs:varname = "st"
+            float2 outputs:result
+        }
+    }
+
+    def Material "Rug"
+    {
+        token outputs:mdl:surface.connect = </Materials/Rug/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Rug/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.5, 0.5, 0.5)
+            color3f inputs:diffuseColor.connect = </Materials/Rug/Texture.outputs:rgb>
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.97
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.5, 0.5, 0.5)
+            asset inputs:diffuse_texture = @./textures/rug.png@
+            color3f inputs:diffuse_tint = (1, 1, 1)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.97
+            float inputs:round_edges_radius = 0.0015
+            float2 inputs:texture_scale = (1, 1)
+            token outputs:out
+        }
+
+        def Shader "Texture"
+        {
+            uniform token info:id = "UsdUVTexture"
+            asset inputs:file = @./textures/rug.png@
+            token inputs:sourceColorSpace = "sRGB"
+            float2 inputs:st.connect = </Materials/Rug/UV.outputs:result>
+            float3 outputs:rgb
+        }
+
+        def Shader "UV"
+        {
+            uniform token info:id = "UsdPrimvarReader_float2"
+            token inputs:varname = "st"
+            float2 outputs:result
+        }
+    }
+
+    def Material "Teal"
+    {
+        token outputs:mdl:surface.connect = </Materials/Teal/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Teal/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.12, 0.27, 0.29)
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.78
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.12, 0.27, 0.29)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.78
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "Navy"
+    {
+        token outputs:mdl:surface.connect = </Materials/Navy/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Navy/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.025, 0.07, 0.12)
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.25
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.025, 0.07, 0.12)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.25
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "Leaf"
+    {
+        token outputs:mdl:surface.connect = </Materials/Leaf/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Leaf/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.07, 0.18, 0.055)
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.7
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.07, 0.18, 0.055)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.7
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "Light"
+    {
+        token outputs:mdl:surface.connect = </Materials/Light/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/Light/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (1, 0.95, 0.86)
+            color3f inputs:emissiveColor = (20, 19, 17.2)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.4
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (1, 0.95, 0.86)
+            color3f inputs:emissive_color = (1, 0.95, 0.86)
+            float inputs:emissive_intensity = 20
+            bool inputs:enable_emission = 1
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.4
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "ShelfLED"
+    {
+        token outputs:mdl:surface.connect = </Materials/ShelfLED/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/ShelfLED/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.88, 0.95, 1)
+            color3f inputs:emissiveColor = (836, 902.5, 950)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.45
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.88, 0.95, 1)
+            color3f inputs:emissive_color = (0.88, 0.95, 1)
+            float inputs:emissive_intensity = 950
+            bool inputs:enable_emission = 1
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.45
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "HomeShade"
+    {
+        token outputs:mdl:surface.connect = </Materials/HomeShade/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/HomeShade/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.69, 0.65, 0.55)
+            color3f inputs:emissiveColor = (0, 0, 0)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.82
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (0.69, 0.65, 0.55)
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.82
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "HomeDiffuser"
+    {
+        token outputs:mdl:surface.connect = </Materials/HomeDiffuser/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/HomeDiffuser/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (1, 0.96, 0.89)
+            color3f inputs:emissiveColor = (180, 172.8, 160.2)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (1, 0.96, 0.89)
+            color3f inputs:emissive_color = (1, 0.96, 0.89)
+            float inputs:emissive_intensity = 180
+            bool inputs:enable_emission = 1
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 0.5
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "WindowDaylight"
+    {
+        token outputs:mdl:surface.connect = </Materials/WindowDaylight/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/WindowDaylight/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (1, 0.9, 0.72)
+            color3f inputs:emissiveColor = (350, 315, 252.00002)
+            float inputs:metallic = 0
+            float inputs:roughness = 1
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (1, 0.9, 0.72)
+            color3f inputs:emissive_color = (1, 0.9, 0.72)
+            float inputs:emissive_intensity = 350
+            bool inputs:enable_emission = 1
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 1
+            float inputs:round_edges_radius = 0.0015
+            token outputs:out
+        }
+    }
+
+    def Material "CityView"
+    {
+        token outputs:mdl:surface.connect = </Materials/CityView/PBR.outputs:out>
+        token outputs:surface.connect = </Materials/CityView/Preview.outputs:surface>
+
+        def Shader "Preview"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (1, 1, 1)
+            color3f inputs:diffuseColor.connect = </Materials/CityView/Texture.outputs:rgb>
+            color3f inputs:emissiveColor = (420, 420, 420)
+            color3f inputs:emissiveColor.connect = </Materials/CityView/EmissionTexture.outputs:rgb>
+            float inputs:metallic = 0
+            float inputs:roughness = 1
+            token outputs:surface
+        }
+
+        def Shader "PBR"
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+            uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+            color3f inputs:diffuse_color_constant = (1, 1, 1)
+            asset inputs:diffuse_texture = @./textures/city_daytime.png@
+            color3f inputs:diffuse_tint = (1, 1, 1)
+            color3f inputs:emissive_color = (1, 1, 1)
+            asset inputs:emissive_color_texture = @./textures/city_daytime.png@
+            float inputs:emissive_intensity = 420
+            bool inputs:enable_emission = 1
+            float inputs:metallic_constant = 0
+            float inputs:reflection_roughness_constant = 1
+            float inputs:round_edges_radius = 0.0015
+            float2 inputs:texture_scale = (1, 1)
+            token outputs:out
+        }
+
+        def Shader "Texture"
+        {
+            uniform token info:id = "UsdUVTexture"
+            asset inputs:file = @./textures/city_daytime.png@
+            token inputs:sourceColorSpace = "sRGB"
+            float2 inputs:st.connect = </Materials/CityView/UV.outputs:result>
+            float3 outputs:rgb
+        }
+
+        def Shader "UV"
+        {
+            uniform token info:id = "UsdPrimvarReader_float2"
+            token inputs:varname = "st"
+            float2 outputs:result
+        }
+
+        def Shader "EmissionTexture"
+        {
+            uniform token info:id = "UsdUVTexture"
+            asset inputs:file = @./textures/city_daytime.png@
+            float4 inputs:scale = (420, 420, 420, 1)
+            token inputs:sourceColorSpace = "sRGB"
+            float2 inputs:st.connect = </Materials/CityView/UV.outputs:result>
+            float3 outputs:rgb
+        }
+    }
+}
+

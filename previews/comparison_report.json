@@ -1,0 +1,38 @@
+{
+  "comparison_home": {
+    "camera": "Room",
+    "mode": "home",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 67.07170910493826,
+    "std": 63.994442787512746,
+    "clipped_white_fraction": 0.0
+  },
+  "comparison_sunlight": {
+    "camera": "Room",
+    "mode": "sunlight",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 91.25593642832648,
+    "std": 65.14008548428221,
+    "clipped_white_fraction": 0.005471322016460905
+  },
+  "comparison_both": {
+    "camera": "Room",
+    "mode": "both",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 119.66432698902607,
+    "std": 70.84397641404945,
+    "clipped_white_fraction": 0.007570730452674897
+  }
+}

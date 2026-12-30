@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "modes": {
+    "home": {
+      "light_group_outputs_correct": true,
+      "emissive_groups_correct": true,
+      "camera_exposure_unchanged": true,
+      "independent_door_switches_verified": true
+    },
+    "sunlight": {
+      "light_group_outputs_correct": true,
+      "emissive_groups_correct": true,
+      "camera_exposure_unchanged": true,
+      "independent_door_switches_verified": true
+    },
+    "both": {
+      "light_group_outputs_correct": true,
+      "emissive_groups_correct": true,
+      "camera_exposure_unchanged": true,
+      "independent_door_switches_verified": true
+    }
+  },
+  "saved_variants_verified": true,
+  "page_buttons_verified": true,
+  "verified_camera_count": 2,
+  "mean_rgb_by_shelf_top_to_bottom_0_255": {
+    "home": [
+      143.9,
+      132.7,
+      130.6,
+      132.4,
+      129.4,
+      133.4
+    ],
+    "sunlight": [
+      15.8,
+      16.6,
+      15.4,
+      13.8,
+      12.3,
+      11.3
+    ],
+    "both": [
+      147.5,
+      137.4,
+      135.6,
+      136.9,
+      133.7,
+      137.4
+    ]
+  }
+}

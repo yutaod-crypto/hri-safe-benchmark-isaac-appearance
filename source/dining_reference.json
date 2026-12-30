@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "task_id": "H1-03",
+  "source": {
+    "kind": "user_image",
+    "provided_in_conversation": true,
+    "local_path": null,
+    "pixel_dimensions": [
+      799,
+      596
+    ],
+    "description": "Wood dining table with broad curved pedestal ends, four slatted wood chairs with pale seats, teal walls, large white divided-light window, blue/cream patterned rug, navy blue vases with flower branches on a tray, and a framed bridge picture."
+  },
+  "estimated_dimensions_m": {
+    "table_height": 0.76,
+    "table_width": 0.92,
+    "table_length": 1.4,
+    "chair_seat_height": 0.455
+  }
+}

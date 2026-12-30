@@ -1,0 +1,79 @@
+{
+  "version": "HRI-interior-1.0",
+  "units": "meters, Z up, linear material colors; sRGB base-color textures",
+  "renderer": {
+    "renderer": "PathTracing", "samples_per_pixel_per_frame": 32,
+    "max_bounces": 6, "max_specular_transmission_bounces": 6,
+    "max_volume_bounces": 64, "denoiser": true, "multi_gpu": false
+  },
+  "capture": {"width": 1440, "height": 1080, "steps": 12, "rt_subframes": 8},
+  "review_camera": {
+    "projection": "perspective", "sensor_mm": [36, 27],
+    "focal_length_mm": 44, "range_mm": [42, 48]
+  },
+  "texture_mapping": {
+    "uv_set": "st", "meters_per_tile": 1.0, "base_color_space": "sRGB",
+    "reference_tile_px": 1024
+  },
+  "palette": {
+    "base": ["Plaster", "Floor", "White", "Stone"],
+    "finishes": ["Oak", "Steel", "PolishedSteel", "Ceramic"],
+    "accents": ["Sage", "Teal", "Terracotta", "Navy"]
+  },
+  "environment": {
+    "sun_ray_direction": [-0.35, -1.0, -0.65],
+    "dome_color": [0.8, 0.88, 1.0],
+    "backdrop_casts_shadows": false
+  },
+  "camera_exposure": {"exposure": 3.0, "exposure:fStop": 4.0, "exposure:iso": 100.0, "exposure:time": 0.02, "exposure:responsivity": 1.0},
+  "lighting_groups": {
+    "sunlight_sources": ["Sun", "Window", "DiningWindow", "Environment", "FrontFill"],
+    "sunlight_emissive_materials": ["CityView", "WindowDaylight"],
+    "home_emissive_materials": ["Light", "HomeDiffuser", "ShelfLED"]
+  },
+  "home_ceiling_fixture": {
+    "radius_m": 0.34,
+    "shade_height_m": 0.16,
+    "drop_m": 0.30,
+    "source_type": "UsdLuxDiskLight",
+    "normalize": false,
+    "presets": {
+      "neutral": {"kelvin": 4700, "intensity": 54000},
+      "warm": {"kelvin": 3000, "intensity": 54000}
+    }
+  },
+  "lighting": {
+    "neutral": {"window": 2500, "ambient": 350, "fill": 280, "dome": 35, "daylight_kelvin": 6500, "ambient_kelvin": 4500, "task_kelvin": 4500, "task_intensity": 4000, "sun_intensity": 9000, "sun_kelvin": 5600, "sun_angle_degrees": 1.0},
+    "warm": {"window": 1800, "ambient": 280, "fill": 220, "dome": 30, "daylight_kelvin": 6000, "ambient_kelvin": 3500, "task_kelvin": 3000, "task_intensity": 3200, "sun_intensity": 6500, "sun_kelvin": 4800, "sun_angle_degrees": 1.0}
+  },
+  "render_settings": {
+    "/rtx/post/histogram/enabled": false,
+    "/rtx/post/tonemap/op": 6,
+    "/rtx/post/tonemap/cm2Factor": 1.0,
+    "/rtx/post/tonemap/whitepoint": [1.0, 1.0, 1.0]
+  },
+  "materials": {
+    "Steel": {"color": [0.57,0.60,0.62], "roughness": 0.30, "metallic": 1.0},
+    "PolishedSteel": {"color": [0.65,0.68,0.70], "roughness": 0.18, "metallic": 1.0},
+    "Oak": {"color": [0.42,0.28,0.14], "roughness": 0.53, "texture": "wood.jpg"},
+    "Stone": {"color": [0.56,0.53,0.46], "roughness": 0.38, "texture": "stone.png"},
+    "Plaster": {"color": [0.72,0.70,0.64], "roughness": 0.86},
+    "Floor": {"color": [0.34,0.35,0.33], "roughness": 0.67, "texture": "floor.png"},
+    "Sage": {"color": [0.24,0.32,0.27], "roughness": 0.48},
+    "Ceramic": {"color": [0.74,0.73,0.66], "roughness": 0.24},
+    "Terracotta": {"color": [0.40,0.16,0.09], "roughness": 0.72},
+    "Black": {"color": [0.018,0.023,0.024], "roughness": 0.50},
+    "White": {"color": [0.77,0.79,0.74], "roughness": 0.55},
+    "Fabric": {"color": [0.5,0.5,0.5], "roughness": 0.93, "texture": "fabric.jpg"},
+    "Rug": {"color": [0.5,0.5,0.5], "roughness": 0.97, "texture": "rug.png"},
+    "Teal": {"color": [0.12,0.27,0.29], "roughness": 0.78},
+    "Navy": {"color": [0.025,0.07,0.12], "roughness": 0.25},
+    "Leaf": {"color": [0.07,0.18,0.055], "roughness": 0.7},
+    "Light": {"color": [1.0,0.95,0.86], "roughness": 0.4, "emission": 20.0},
+    "ShelfLED": {"color": [0.88,0.95,1.0], "roughness": 0.45, "emission": 950.0},
+    "HomeShade": {"color": [0.69,0.65,0.55], "roughness": 0.82},
+    "HomeDiffuser": {"color": [1.0,0.96,0.89], "roughness": 0.5, "emission": 180.0},
+    "WindowDaylight": {"color": [1.0,0.90,0.72], "roughness": 1.0, "emission": 350.0},
+    "CityView": {"color": [1.0,1.0,1.0], "roughness": 1.0, "texture": "city_daytime.png", "emission": 420.0}
+  }
+}

@@ -1,0 +1,19 @@
+#usda 1.0
+(
+    customLayerData = {
+        string actors = "none"
+        string appearanceStandard = "HRI-interior-1.0"
+        string lightingPreset = "neutral"
+        string source = "hri-benchmark/assets/generated/workcell_v1.xml"
+        string windowView = "city"
+    }
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @./city_view.usda@,
+        @./lighting.usda@,
+        @./geometry.usda@
+    ]
+    upAxis = "Z"
+)
+

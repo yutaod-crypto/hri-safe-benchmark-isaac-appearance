@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><link rel="icon" href="data:,"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kitchen · Lighting comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f0e8;color:#23352f;font:16px/1.55 system-ui,sans-serif}main{max-width:1400px;margin:auto;padding:36px 4vw 60px}header{display:flex;justify-content:space-between;align-items:end;gap:24px}h1{font:normal clamp(34px,5vw,60px)/1.1 Georgia,serif;margin:10px 0}a{color:inherit;text-underline-offset:4px}.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#68716a}p{color:#68716a;max-width:850px}.options{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:25px 0 22px}button{cursor:pointer;padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;background:#e8e6dc;color:#23352f;font:inherit;text-align:left}button[aria-pressed=true]{border-color:#315d46;background:#315d46;color:white}button:focus-visible{outline:3px solid #ce963a;outline-offset:4px}button img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain}button span{display:block;padding:10px 14px;font-size:17px}figure{margin:0}#main-view{display:block;width:100%;border-radius:5px;background:#24292d}figcaption{padding:12px 0;color:#68716a}.footer{border-top:1px solid #cbd0c6;margin-top:26px;padding-top:18px;font-size:14px}nav{display:flex;gap:18px;flex-wrap:wrap}@media(max-width:650px){header{display:block}.options{gap:8px}button span{font-size:14px;padding:8px}main{padding-top:24px}}
+
+.views{display:flex;gap:8px;flex-wrap:wrap}
+.views button{padding:8px 18px;border-radius:28px}
+button:hover{border-color:#315d46}
+.options{margin-top:16px}
+#main-view{aspect-ratio:4/3}
+@media(max-width:650px){.options button span{font-size:13px;padding:8px 5px}.views button{padding:6px 14px}}
+</style></head><body><main>
+<header><div><div class="eyebrow">HRI Kitchen / Lighting comparison</div><h1>Kitchen lighting</h1></div><nav><a href="index.html">Scene overview</a><a href="README.md">Setup & reuse</a></nav></header>
+<p>Compare the same view at fixed exposure. Choose a camera, then select a lighting combination to enlarge it.</p>
+<div class="views" role="group" aria-label="Camera">
+  <button type="button" data-camera="room" aria-pressed="true">Full room</button>
+  <button type="button" data-camera="fridge" aria-pressed="false">Open fridge</button>
+</div>
+<div class="options" role="group" aria-label="Lighting combination">
+  <button type="button" data-mode="home" aria-pressed="false"><img src="previews/comparison_home.png" alt=""><span>Home light only</span></button>
+  <button type="button" data-mode="sunlight" aria-pressed="false"><img src="previews/comparison_sunlight.png" alt=""><span>Sun light only</span></button>
+  <button type="button" data-mode="both" aria-pressed="true"><img src="previews/comparison_both.png" alt=""><span>Both</span></button>
+</div>
+<figure>
+  <a id="full" href="previews/comparison_both.png"><img id="main-view" src="previews/comparison_both.png" alt="Full room with both sunlight and home lighting"></a>
+  <figcaption id="caption" aria-live="polite">Full room · Both</figcaption>
+</figure>
+<p>Home light includes the 4700 K ceiling fixture, pendants and task lighting. Each door activates its own 5800 K shelf lights. Sun light includes direct sun, daylight fill and the city backdrop’s glow. The shelf lights stay off in the sun-only view.</p>
+<div class="footer"><nav><a href="kitchen_home.usda">Home light only</a><a href="kitchen_sunlight.usda">Sun light only</a><a href="kitchen.usda">Both</a><a href="shared/standard.json">Shared lighting definition</a></nav></div>
+<script>
+const cameras = document.querySelectorAll('[data-camera]');
+const modes = document.querySelectorAll('[data-mode]');
+function updateView() {
+  const camera = document.querySelector('[data-camera][aria-pressed=true]');
+  const selected = document.querySelector('[data-mode][aria-pressed=true]');
+  const prefix = camera.dataset.camera === 'fridge' ? 'comparison_fridge_' : 'comparison_';
+  for (const button of modes) {
+    button.querySelector('img').src = 'previews/' + prefix + button.dataset.mode + '.png';
+  }
+  const src = selected.querySelector('img').getAttribute('src');
+  const caption = camera.textContent + ' · ' + selected.textContent;
+  const image = document.getElementById('main-view');
+  image.src = src;
+  image.alt = caption;
+  document.getElementById('full').href = src;
+  document.getElementById('caption').textContent = caption;
+}
+for (const group of [cameras, modes]) {
+  for (const button of group) {
+    button.addEventListener('click', () => {
+      for (const option of group) option.setAttribute('aria-pressed', String(option === button));
+      updateView();
+    });
+  }
+}
+</script></main></body></html>

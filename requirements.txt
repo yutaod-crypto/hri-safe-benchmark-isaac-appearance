@@ -1,0 +1,4 @@
+# Offline scene tools. Use a separate Isaac Sim Python for rendering.
+usd-core==25.5.1
+numpy==1.26.4
+Pillow>=10,<14

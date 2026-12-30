@@ -1,0 +1,22 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Room"
+    {
+        over "WindowDaylight" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Looks/CityView>
+            texCoord2f[] primvars:st = [(0, 0.38), (1, 0.38), (1, 0.77), (0, 0.77), (0, 0.38), (1, 0.38), (1, 0.77), (0, 0.77), (0, 0.38), (1, 0.38), (1, 0.77), (0, 0.77), (0, 0.38), (1, 0.38), (1, 0.77), (0, 0.77), (0, 0.38), (1, 0.38), (1, 0.77), (0, 0.77), (0, 0.38), (1, 0.38), (1, 0.77), (0, 0.77)] (
+                interpolation = "faceVarying"
+            )
+        }
+    }
+}
+

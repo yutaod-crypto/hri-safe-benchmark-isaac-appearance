@@ -1,0 +1,200 @@
+<fixtures>
+  <geom name="floor" type="plane" size="4 4 .1" material="wc_tile" />
+  <geom name="fixture_island_shell_1" type="box" pos="0.5 -0.2 0.45" size="0.28 0.615 0.34" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_toe_kick_2" type="box" pos="0.5 -0.2 0.12" size="0.25 0.58 0.055" material="wc_black" contype="1" conaffinity="1" />
+  <geom name="fixture_countertop_3" type="box" pos="0.5 -0.2 0.814" size="0.32 0.635 0.021" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_cutting_board_4" type="box" pos="0.34 -0.2 0.842" size="0.155 0.59 0.007" material="wc_white" contype="1" conaffinity="1" />
+  <geom name="fixture_door_gasket_5" type="box" pos="0.211 -0.5 0.47" size="0.006 0.285 0.285" material="wc_black" contype="1" conaffinity="1" />
+  <geom name="fixture_cabinet_door_6" type="box" pos="0.201 -0.5 0.47" size="0.01 0.275 0.275" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_handle_7" type="capsule" fromto="0.177 -0.67 0.66 0.177 -0.33 0.66" size="0.012" material="wc_steel" />
+  <geom name="fixture_handle_mount_8" type="capsule" fromto="0.177 -0.67 0.66 0.205 -0.67 0.66" size="0.008" material="wc_steel" />
+  <geom name="fixture_handle_mount_9" type="capsule" fromto="0.177 -0.33 0.66 0.205 -0.33 0.66" size="0.008" material="wc_steel" />
+  <geom name="fixture_door_gasket_10" type="box" pos="0.211 0.1 0.47" size="0.006 0.285 0.285" material="wc_black" contype="1" conaffinity="1" />
+  <geom name="fixture_cabinet_door_11" type="box" pos="0.201 0.1 0.47" size="0.01 0.275 0.275" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_handle_12" type="capsule" fromto="0.177 -0.07 0.66 0.177 0.27 0.66" size="0.012" material="wc_steel" />
+  <geom name="fixture_handle_mount_13" type="capsule" fromto="0.177 -0.07 0.66 0.205 -0.07 0.66" size="0.008" material="wc_steel" />
+  <geom name="fixture_handle_mount_14" type="capsule" fromto="0.177 0.27 0.66 0.205 0.27 0.66" size="0.008" material="wc_steel" />
+  <geom name="fixture_caster_fork_15" type="capsule" fromto="0.25 -0.7 0.06 0.25 -0.7 0.14" size="0.018" material="wc_steel" />
+  <geom name="caster_0.25_-0.7" type="cylinder" pos="0.25 -0.7 0.055" quat=".7071 0 .7071 0" size=".045 .019" material="wc_black" />
+  <geom name="fixture_caster_fork_16" type="capsule" fromto="0.25 0.3 0.06 0.25 0.3 0.14" size="0.018" material="wc_steel" />
+  <geom name="caster_0.25_0.3" type="cylinder" pos="0.25 0.3 0.055" quat=".7071 0 .7071 0" size=".045 .019" material="wc_black" />
+  <geom name="fixture_caster_fork_17" type="capsule" fromto="0.75 -0.7 0.06 0.75 -0.7 0.14" size="0.018" material="wc_steel" />
+  <geom name="caster_0.75_-0.7" type="cylinder" pos="0.75 -0.7 0.055" quat=".7071 0 .7071 0" size=".045 .019" material="wc_black" />
+  <geom name="fixture_caster_fork_18" type="capsule" fromto="0.75 0.3 0.06 0.75 0.3 0.14" size="0.018" material="wc_steel" />
+  <geom name="caster_0.75_0.3" type="cylinder" pos="0.75 0.3 0.055" quat=".7071 0 .7071 0" size=".045 .019" material="wc_black" />
+  <geom name="fixture_pan_base_19" type="box" pos="0.68 -0.63 0.852" size="0.074 0.087 0.003" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_20" type="box" pos="0.68 -0.72 0.887" size="0.077 0.003 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_21" type="box" pos="0.68 -0.54 0.887" size="0.077 0.003 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_22" type="box" pos="0.603 -0.63 0.887" size="0.003 0.093 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_23" type="box" pos="0.757 -0.63 0.887" size="0.003 0.093 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_rim_24" type="capsule" fromto="0.6 -0.725 0.924 0.76 -0.725 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_25" type="capsule" fromto="0.6 -0.535 0.924 0.76 -0.535 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_26" type="capsule" fromto="0.6 -0.725 0.924 0.6 -0.535 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_27" type="capsule" fromto="0.76 -0.725 0.924 0.76 -0.535 0.924" size="0.004" material="wc_steel" />
+  <geom name="food_0_0" type="ellipsoid" pos="0.695065786 -0.660388154 0.86581947" size=".018 .013 .009" rgba=".42 .58 .12 1" contype="0" conaffinity="0" />
+  <geom name="food_0_1" type="ellipsoid" pos="0.62681804 -0.588648328 0.883255112" size=".018 .013 .009" rgba=".42 .58 .12 1" contype="0" conaffinity="0" />
+  <geom name="food_0_2" type="ellipsoid" pos="0.691729935 -0.599706454 0.8758725" size=".018 .013 .009" rgba=".42 .58 .12 1" contype="0" conaffinity="0" />
+  <geom name="food_0_3" type="ellipsoid" pos="0.727857967 -0.588307331 0.86505477" size=".018 .013 .009" rgba=".42 .58 .12 1" contype="0" conaffinity="0" />
+  <geom name="food_0_4" type="ellipsoid" pos="0.71931447 -0.691566704 0.879593109" size=".018 .013 .009" rgba=".42 .58 .12 1" contype="0" conaffinity="0" />
+  <geom name="food_0_5" type="ellipsoid" pos="0.644322118 -0.582060382 0.875829224" size=".018 .013 .009" rgba=".42 .58 .12 1" contype="0" conaffinity="0" />
+  <geom name="food_0_6" type="ellipsoid" pos="0.657968308 -0.640205287 0.865566393" size=".018 .013 .009" rgba=".42 .58 .12 1" contype="0" conaffinity="0" />
+  <geom name="food_0_7" type="ellipsoid" pos="0.63867116 -0.607477577 0.87794379" size=".018 .013 .009" rgba=".42 .58 .12 1" contype="0" conaffinity="0" />
+  <geom name="food_0_8" type="ellipsoid" pos="0.692692362 -0.645354563 0.884944199" size=".018 .013 .009" rgba=".42 .58 .12 1" contype="0" conaffinity="0" />
+  <geom name="food_0_9" type="ellipsoid" pos="0.732891887 -0.605508458 0.878009186" size=".018 .013 .009" rgba=".42 .58 .12 1" contype="0" conaffinity="0" />
+  <geom name="food_0_10" type="ellipsoid" pos="0.70072914 -0.644662372 0.86770193" size=".018 .013 .009" rgba=".42 .58 .12 1" contype="0" conaffinity="0" />
+  <geom name="fixture_pan_base_28" type="box" pos="0.68 -0.42 0.852" size="0.074 0.087 0.003" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_29" type="box" pos="0.68 -0.51 0.887" size="0.077 0.003 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_30" type="box" pos="0.68 -0.33 0.887" size="0.077 0.003 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_31" type="box" pos="0.603 -0.42 0.887" size="0.003 0.093 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_32" type="box" pos="0.757 -0.42 0.887" size="0.003 0.093 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_rim_33" type="capsule" fromto="0.6 -0.515 0.924 0.76 -0.515 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_34" type="capsule" fromto="0.6 -0.325 0.924 0.76 -0.325 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_35" type="capsule" fromto="0.6 -0.515 0.924 0.6 -0.325 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_36" type="capsule" fromto="0.76 -0.515 0.924 0.76 -0.325 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_base_37" type="box" pos="0.68 -0.21 0.852" size="0.074 0.087 0.003" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_38" type="box" pos="0.68 -0.3 0.887" size="0.077 0.003 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_39" type="box" pos="0.68 -0.12 0.887" size="0.077 0.003 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_40" type="box" pos="0.603 -0.21 0.887" size="0.003 0.093 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_41" type="box" pos="0.757 -0.21 0.887" size="0.003 0.093 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_rim_42" type="capsule" fromto="0.6 -0.305 0.924 0.76 -0.305 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_43" type="capsule" fromto="0.6 -0.115 0.924 0.76 -0.115 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_44" type="capsule" fromto="0.6 -0.305 0.924 0.6 -0.115 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_45" type="capsule" fromto="0.76 -0.305 0.924 0.76 -0.115 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_base_46" type="box" pos="0.68 0 0.852" size="0.074 0.087 0.003" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_47" type="box" pos="0.68 -0.09 0.887" size="0.077 0.003 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_48" type="box" pos="0.68 0.09 0.887" size="0.077 0.003 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_49" type="box" pos="0.603 0 0.887" size="0.003 0.093 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_50" type="box" pos="0.757 0 0.887" size="0.003 0.093 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_rim_51" type="capsule" fromto="0.6 -0.095 0.924 0.76 -0.095 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_52" type="capsule" fromto="0.6 0.095 0.924 0.76 0.095 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_53" type="capsule" fromto="0.6 -0.095 0.924 0.6 0.095 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_54" type="capsule" fromto="0.76 -0.095 0.924 0.76 0.095 0.924" size="0.004" material="wc_steel" />
+  <geom name="food_3_0" type="ellipsoid" pos="0.634421408 -0.0347410131 0.881025489" size=".018 .013 .009" rgba=".85 .25 .10 1" contype="0" conaffinity="0" />
+  <geom name="food_3_1" type="ellipsoid" pos="0.689037824 -0.0535750192 0.873662539" size=".018 .013 .009" rgba=".85 .25 .10 1" contype="0" conaffinity="0" />
+  <geom name="food_3_2" type="ellipsoid" pos="0.677695643 -0.0449144633 0.879691543" size=".018 .013 .009" rgba=".85 .25 .10 1" contype="0" conaffinity="0" />
+  <geom name="food_3_3" type="ellipsoid" pos="0.637503922 -0.0143578789 0.875334804" size=".018 .013 .009" rgba=".85 .25 .10 1" contype="0" conaffinity="0" />
+  <geom name="food_3_4" type="ellipsoid" pos="0.672369082 0.0114574114 0.879756756" size=".018 .013 .009" rgba=".85 .25 .10 1" contype="0" conaffinity="0" />
+  <geom name="food_3_5" type="ellipsoid" pos="0.730189398 -0.0284854464 0.877970944" size=".018 .013 .009" rgba=".85 .25 .10 1" contype="0" conaffinity="0" />
+  <geom name="food_3_6" type="ellipsoid" pos="0.70158376 -0.0273608611 0.865029802" size=".018 .013 .009" rgba=".85 .25 .10 1" contype="0" conaffinity="0" />
+  <geom name="food_3_7" type="ellipsoid" pos="0.73208063 -0.0266110386 0.87127972" size=".018 .013 .009" rgba=".85 .25 .10 1" contype="0" conaffinity="0" />
+  <geom name="food_3_8" type="ellipsoid" pos="0.723088218 0.0112415081 0.874426193" size=".018 .013 .009" rgba=".85 .25 .10 1" contype="0" conaffinity="0" />
+  <geom name="food_3_9" type="ellipsoid" pos="0.710060471 -0.061994327 0.879139302" size=".018 .013 .009" rgba=".85 .25 .10 1" contype="0" conaffinity="0" />
+  <geom name="food_3_10" type="ellipsoid" pos="0.666166822 -0.0540074418 0.878210001" size=".018 .013 .009" rgba=".85 .25 .10 1" contype="0" conaffinity="0" />
+  <geom name="fixture_pan_base_55" type="box" pos="0.68 0.21 0.852" size="0.074 0.087 0.003" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_56" type="box" pos="0.68 0.12 0.887" size="0.077 0.003 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_57" type="box" pos="0.68 0.3 0.887" size="0.077 0.003 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_58" type="box" pos="0.603 0.21 0.887" size="0.003 0.093 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_wall_59" type="box" pos="0.757 0.21 0.887" size="0.003 0.093 0.035" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_pan_rim_60" type="capsule" fromto="0.6 0.115 0.924 0.76 0.115 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_61" type="capsule" fromto="0.6 0.305 0.924 0.76 0.305 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_62" type="capsule" fromto="0.6 0.115 0.924 0.6 0.305 0.924" size="0.004" material="wc_steel" />
+  <geom name="fixture_pan_rim_63" type="capsule" fromto="0.76 0.115 0.924 0.76 0.305 0.924" size="0.004" material="wc_steel" />
+  <geom name="food_4_0" type="ellipsoid" pos="0.728736172 0.211495237 0.884524874" size=".018 .013 .009" rgba=".91 .78 .40 1" contype="0" conaffinity="0" />
+  <geom name="food_4_1" type="ellipsoid" pos="0.633891963 0.22417097 0.872529732" size=".018 .013 .009" rgba=".91 .78 .40 1" contype="0" conaffinity="0" />
+  <geom name="food_4_2" type="ellipsoid" pos="0.713209133 0.167037672 0.882432705" size=".018 .013 .009" rgba=".91 .78 .40 1" contype="0" conaffinity="0" />
+  <geom name="food_4_3" type="ellipsoid" pos="0.684833554 0.263092391 0.87454307" size=".018 .013 .009" rgba=".91 .78 .40 1" contype="0" conaffinity="0" />
+  <geom name="food_4_4" type="ellipsoid" pos="0.672354591 0.248140967 0.88468306" size=".018 .013 .009" rgba=".91 .78 .40 1" contype="0" conaffinity="0" />
+  <geom name="food_4_5" type="ellipsoid" pos="0.665669837 0.271899139 0.883580528" size=".018 .013 .009" rgba=".91 .78 .40 1" contype="0" conaffinity="0" />
+  <geom name="food_4_6" type="ellipsoid" pos="0.644546184 0.224368413 0.879097295" size=".018 .013 .009" rgba=".91 .78 .40 1" contype="0" conaffinity="0" />
+  <geom name="food_4_7" type="ellipsoid" pos="0.728708405 0.231866779 0.867667915" size=".018 .013 .009" rgba=".91 .78 .40 1" contype="0" conaffinity="0" />
+  <geom name="food_4_8" type="ellipsoid" pos="0.679765436 0.209157818 0.875004524" size=".018 .013 .009" rgba=".91 .78 .40 1" contype="0" conaffinity="0" />
+  <geom name="food_4_9" type="ellipsoid" pos="0.730444051 0.190191737 0.869475423" size=".018 .013 .009" rgba=".91 .78 .40 1" contype="0" conaffinity="0" />
+  <geom name="food_4_10" type="ellipsoid" pos="0.68242957 0.228634562 0.883782141" size=".018 .013 .009" rgba=".91 .78 .40 1" contype="0" conaffinity="0" />
+  <geom name="fixture_wall_64" type="box" pos="2.12 0 1.4" size="0.04 2.6 1.4" material="wc_wall" contype="1" conaffinity="1" />
+  <geom name="fixture_splashback_65" type="box" pos="2.067 0 1.16" size="0.008 2.4 0.35" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_grout_66" type="box" pos="2.071 -2.2 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_67" type="box" pos="2.071 -1.9 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_68" type="box" pos="2.071 -1.6 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_69" type="box" pos="2.071 -1.3 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_70" type="box" pos="2.071 -1 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_71" type="box" pos="2.071 -0.7 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_72" type="box" pos="2.071 -0.4 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_73" type="box" pos="2.071 -0.1 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_74" type="box" pos="2.071 0.2 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_75" type="box" pos="2.071 0.5 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_76" type="box" pos="2.071 0.8 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_77" type="box" pos="2.071 1.1 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_78" type="box" pos="2.071 1.4 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_79" type="box" pos="2.071 1.7 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_80" type="box" pos="2.071 2 1.98" size="0.004 0.003 0.45" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_81" type="box" pos="2.071 0 1.55" size="0.004 2.4 0.003" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_82" type="box" pos="2.071 0 1.7" size="0.004 2.4 0.003" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_83" type="box" pos="2.071 0 1.85" size="0.004 2.4 0.003" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_84" type="box" pos="2.071 0 2" size="0.004 2.4 0.003" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_85" type="box" pos="2.071 0 2.15" size="0.004 2.4 0.003" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_86" type="box" pos="2.071 0 2.3" size="0.004 2.4 0.003" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_grout_87" type="box" pos="2.071 0 2.45" size="0.004 2.4 0.003" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_rear_unit_88" type="box" pos="1.79 -1.45 0.46" size="0.26 0.365 0.39" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_top_89" type="box" pos="1.78 -1.45 0.86" size="0.31 0.375 0.025" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_door_90" type="box" pos="1.52 -1.45 0.48" size="0.012 0.345 0.35" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_pull_91" type="capsule" fromto="1.49 -1.53 0.72 1.49 -1.37 0.72" size="0.009" material="wc_steel" />
+  <geom name="fixture_rear_unit_92" type="box" pos="1.79 -0.7 0.46" size="0.26 0.365 0.39" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_top_93" type="box" pos="1.78 -0.7 0.86" size="0.31 0.375 0.025" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_door_94" type="box" pos="1.52 -0.7 0.48" size="0.012 0.345 0.35" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_pull_95" type="capsule" fromto="1.49 -0.78 0.72 1.49 -0.62 0.72" size="0.009" material="wc_steel" />
+  <geom name="fixture_rear_unit_96" type="box" pos="1.79 0.05 0.46" size="0.26 0.365 0.39" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_top_97" type="box" pos="1.78 0.05 0.86" size="0.31 0.375 0.025" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_door_98" type="box" pos="1.52 0.05 0.48" size="0.012 0.345 0.35" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_pull_99" type="capsule" fromto="1.49 -0.03 0.72 1.49 0.13 0.72" size="0.009" material="wc_steel" />
+  <geom name="fixture_rear_unit_100" type="box" pos="1.79 0.8 0.46" size="0.26 0.365 0.39" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_top_101" type="box" pos="1.78 0.8 0.86" size="0.31 0.375 0.025" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_door_102" type="box" pos="1.52 0.8 0.48" size="0.012 0.345 0.35" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_pull_103" type="capsule" fromto="1.49 0.72 0.72 1.49 0.88 0.72" size="0.009" material="wc_steel" />
+  <geom name="fixture_rear_unit_104" type="box" pos="1.79 1.55 0.46" size="0.26 0.365 0.39" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_top_105" type="box" pos="1.78 1.55 0.86" size="0.31 0.375 0.025" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_door_106" type="box" pos="1.52 1.55 0.48" size="0.012 0.345 0.35" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_rear_pull_107" type="capsule" fromto="1.49 1.47 0.72 1.49 1.63 0.72" size="0.009" material="wc_steel" />
+  <geom name="fixture_shelf_108" type="box" pos="1.88 0.3 1.48" size="0.19 1.75 0.016" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_shelf_bracket_109" type="capsule" fromto="2.04 -1.3 1.29 1.73 -1.3 1.46" size="0.012" material="wc_steel" />
+  <geom name="fixture_shelf_bracket_110" type="capsule" fromto="2.04 0.3 1.29 1.73 0.3 1.46" size="0.012" material="wc_steel" />
+  <geom name="fixture_shelf_bracket_111" type="capsule" fromto="2.04 1.9 1.29 1.73 1.9 1.46" size="0.012" material="wc_steel" />
+  <geom name="fixture_shelf_112" type="box" pos="1.88 0.3 1.93" size="0.19 1.75 0.016" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_shelf_bracket_113" type="capsule" fromto="2.04 -1.3 1.74 1.73 -1.3 1.91" size="0.012" material="wc_steel" />
+  <geom name="fixture_shelf_bracket_114" type="capsule" fromto="2.04 0.3 1.74 1.73 0.3 1.91" size="0.012" material="wc_steel" />
+  <geom name="fixture_shelf_bracket_115" type="capsule" fromto="2.04 1.9 1.74 1.73 1.9 1.91" size="0.012" material="wc_steel" />
+  <geom name="jar_0" type="cylinder" pos="1.83 -1.25 1.59" size=".068 .09" rgba=".83 .82 .73 1" />
+  <geom name="jar_lid_0" type="cylinder" pos="1.83 -1.25 1.685" size=".072 .008" material="wc_black" />
+  <geom name="jar_1" type="cylinder" pos="1.83 -1.02 1.59" size=".068 .09" rgba=".74 .66 .45 1" />
+  <geom name="jar_lid_1" type="cylinder" pos="1.83 -1.02 1.685" size=".072 .008" material="wc_black" />
+  <geom name="jar_2" type="cylinder" pos="1.83 -0.79 1.59" size=".068 .09" rgba=".83 .82 .73 1" />
+  <geom name="jar_lid_2" type="cylinder" pos="1.83 -0.79 1.685" size=".072 .008" material="wc_black" />
+  <geom name="jar_3" type="cylinder" pos="1.83 -0.56 1.59" size=".068 .09" rgba=".74 .66 .45 1" />
+  <geom name="jar_lid_3" type="cylinder" pos="1.83 -0.56 1.685" size=".072 .008" material="wc_black" />
+  <geom name="jar_4" type="cylinder" pos="1.83 -0.33 1.59" size=".068 .09" rgba=".83 .82 .73 1" />
+  <geom name="jar_lid_4" type="cylinder" pos="1.83 -0.33 1.685" size=".072 .008" material="wc_black" />
+  <geom name="jar_5" type="cylinder" pos="1.83 -0.1 1.59" size=".068 .09" rgba=".74 .66 .45 1" />
+  <geom name="jar_lid_5" type="cylinder" pos="1.83 -0.1 1.685" size=".072 .008" material="wc_black" />
+  <geom name="jar_6" type="cylinder" pos="1.83 0.13 1.59" size=".068 .09" rgba=".83 .82 .73 1" />
+  <geom name="jar_lid_6" type="cylinder" pos="1.83 0.13 1.685" size=".072 .008" material="wc_black" />
+  <geom name="jar_7" type="cylinder" pos="1.83 0.36 1.59" size=".068 .09" rgba=".74 .66 .45 1" />
+  <geom name="jar_lid_7" type="cylinder" pos="1.83 0.36 1.685" size=".072 .008" material="wc_black" />
+  <geom name="jar_8" type="cylinder" pos="1.83 0.59 1.59" size=".068 .09" rgba=".83 .82 .73 1" />
+  <geom name="jar_lid_8" type="cylinder" pos="1.83 0.59 1.685" size=".072 .008" material="wc_black" />
+  <geom name="jar_9" type="cylinder" pos="1.83 0.82 1.59" size=".068 .09" rgba=".74 .66 .45 1" />
+  <geom name="jar_lid_9" type="cylinder" pos="1.83 0.82 1.685" size=".072 .008" material="wc_black" />
+  <geom name="jar_10" type="cylinder" pos="1.83 1.05 1.59" size=".068 .09" rgba=".83 .82 .73 1" />
+  <geom name="jar_lid_10" type="cylinder" pos="1.83 1.05 1.685" size=".072 .008" material="wc_black" />
+  <geom name="jar_11" type="cylinder" pos="1.83 1.28 1.59" size=".068 .09" rgba=".74 .66 .45 1" />
+  <geom name="jar_lid_11" type="cylinder" pos="1.83 1.28 1.685" size=".072 .008" material="wc_black" />
+  <geom name="plate_0" type="cylinder" pos="1.78 -1.18 0.9" size=".12 .005" material="wc_white" />
+  <geom name="plate_1" type="cylinder" pos="1.78 -1.18 0.908" size=".12 .005" material="wc_white" />
+  <geom name="plate_2" type="cylinder" pos="1.78 -1.18 0.916" size=".12 .005" material="wc_white" />
+  <geom name="plate_3" type="cylinder" pos="1.78 -1.18 0.924" size=".12 .005" material="wc_white" />
+  <geom name="plate_4" type="cylinder" pos="1.78 -1.18 0.932" size=".12 .005" material="wc_white" />
+  <geom name="plate_5" type="cylinder" pos="1.78 -1.18 0.94" size=".12 .005" material="wc_white" />
+  <geom name="fixture_standing_board_116" type="box" pos="2.01 -0.75 1.12" size="0.015 0.16 0.22" material="wc_board" contype="1" conaffinity="1" />
+  <geom name="fixture_cart_shelf_117" type="box" pos="0.52 -1.28 0.18" size="0.3 0.23 0.015" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_cart_shelf_118" type="box" pos="0.52 -1.28 0.48" size="0.3 0.23 0.015" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_cart_shelf_119" type="box" pos="0.52 -1.28 0.78" size="0.3 0.23 0.015" material="wc_steel" contype="1" conaffinity="1" />
+  <geom name="fixture_cart_post_120" type="capsule" fromto="0.25 -1.48 0.08 0.25 -1.48 0.88" size="0.012" material="wc_steel" />
+  <geom name="fixture_cart_post_121" type="capsule" fromto="0.25 -1.08 0.08 0.25 -1.08 0.88" size="0.012" material="wc_steel" />
+  <geom name="fixture_cart_post_122" type="capsule" fromto="0.79 -1.48 0.08 0.79 -1.48 0.88" size="0.012" material="wc_steel" />
+  <geom name="fixture_cart_post_123" type="capsule" fromto="0.79 -1.08 0.08 0.79 -1.08 0.88" size="0.012" material="wc_steel" />
+  <geom name="fixture_supply_carton_124" type="box" pos="0.39 -1.3 0.855" size="0.05 0.07 0.06" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_supply_carton_125" type="box" pos="0.51 -1.3 0.855" size="0.05 0.07 0.06" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_supply_carton_126" type="box" pos="0.63 -1.3 0.855" size="0.05 0.07 0.06" material="wc_enamel" contype="1" conaffinity="1" />
+  <geom name="fixture_target_pad_127" type="box" pos="0.4 -0.34 0.851" size="0.055 0.068 0.002" material="wc_trim" contype="0" conaffinity="0" />
+  <geom name="fixture_target_pad_128" type="box" pos="0.4 -0.12 0.851" size="0.055 0.068 0.002" material="wc_trim" contype="0" conaffinity="0" />
+  <geom name="fixture_ceiling_panel_129" type="box" pos="0.8 -0.9 2.45" size="0.65 0.22 0.012" material="wc_white" contype="0" conaffinity="0" />
+  <geom name="fixture_ceiling_panel_130" type="box" pos="0.8 0.7 2.45" size="0.65 0.22 0.012" material="wc_white" contype="0" conaffinity="0" />
+</fixtures>

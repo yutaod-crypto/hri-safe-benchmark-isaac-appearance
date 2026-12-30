@@ -1,0 +1,5 @@
+# The OpenUSD writer terminates text layers with a blank line.
+*.usda text eol=lf whitespace=-blank-at-eof
+*.sh text eol=lf
+*.png binary
+*.jpg binary

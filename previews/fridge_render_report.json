@@ -1,0 +1,14 @@
+{
+  "FridgeOpen": {
+    "camera": "Fridge",
+    "mode": "both",
+    "shape": [
+      1080,
+      1440,
+      3
+    ],
+    "mean": 82.65265817901235,
+    "std": 54.70460641611052,
+    "clipped_white_fraction": 3.858024691358025e-06
+  }
+}

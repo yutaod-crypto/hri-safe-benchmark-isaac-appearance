@@ -1,0 +1,26 @@
+{
+  "open": {
+    "target_opening_deg": 110,
+    "measured_opening_deg": {
+      "FridgeDoor": 109.88783686938423,
+      "FreezerDoor": 109.84093773082174
+    },
+    "interior_visible": {
+      "Fridge": true,
+      "Freezer": true
+    },
+    "passed": true
+  },
+  "close": {
+    "target_opening_deg": 0,
+    "measured_opening_deg": {
+      "FridgeDoor": 0.11190582380819665,
+      "FreezerDoor": 0.15825873975748284
+    },
+    "interior_visible": {
+      "Fridge": false,
+      "Freezer": false
+    },
+    "passed": true
+  }
+}

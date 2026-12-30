@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "range_degrees": [
+    0,
+    110
+  ],
+  "sample_step_degrees": 0.25,
+  "minimum_sampled_separating_gap_mm": 5.999997243285149,
+  "between_sample_motion_bound_mm": 1.5271630954950384,
+  "continuous_gap_lower_bound_mm": 4.472834147790111,
+  "nearest_pair": {
+    "door_part": "/World/Appliances/FridgeDoor/Panel",
+    "obstacle": "/World/Appliances/FridgeSide_1",
+    "angle_deg": 0.0
+  },
+  "collisions": [],
+  "static_geometries_near_sweep": 111,
+  "method": "moving primitive boxes versus static world AABBs; conservative separating-axis check"
+}
